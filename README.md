@@ -42,4 +42,3 @@ See `docs/verification.md` for what was checked for publication.
 
 Vitis HLS comparison, Vivado implementation with timing/utilization, pipelined FFT, PlutoSDR/RFSoC over-the-air test, and Verilog receiver are not done.
 
-CV line: "OFDM transceiver (QPSK, 64-FFT): Verilog transmitter with fixed-point Python reference model; supplied artifacts report bit-exact comparison (SQNR 71.2 dB) and Python receiver BER evaluation. Simulation only; results not independently rerun for this repository."
